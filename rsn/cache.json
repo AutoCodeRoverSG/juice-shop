@@ -66,9 +66,12 @@
 	},
 	"dbSchemaChallenge_1.ts": {
 		"added": [
-			7
+			7,
+			12
 		],
-		"removed": []
+		"removed": [
+			12
+		]
 	},
 	"dbSchemaChallenge_2_correct.ts": {
 		"added": [

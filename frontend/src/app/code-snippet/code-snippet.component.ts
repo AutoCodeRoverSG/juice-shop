@@ -180,6 +180,7 @@ export class CodeSnippetComponent implements OnInit {
         .then(() => {
           if (this.tab.value === 0 && this.fixes !== null) this.toggleTab(1)
         })
+        .catch((err) => { console.log(err) })
     } else {
       this.result = ResultState.Wrong
     }

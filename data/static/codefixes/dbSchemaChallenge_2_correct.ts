@@ -11,7 +11,7 @@ module.exports = function searchProducts () {
           product.name = req.__(product.name)
           product.description = req.__(product.description)
         }
-        res.json(utils.queryResultToJson(products))
+        void res.json(utils.queryResultToJson(products))
       }).catch((error: ErrorWithParent) => {
         next(error.parent)
       })
